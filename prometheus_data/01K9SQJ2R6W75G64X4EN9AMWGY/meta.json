@@ -1,0 +1,18 @@
+{
+	"ulid": "01K9SQJ2R6W75G64X4EN9AMWGY",
+	"minTime": 1762862407473,
+	"maxTime": 1762869600000,
+	"stats": {
+		"numSamples": 272996,
+		"numFloatSamples": 272996,
+		"numSeries": 936,
+		"numChunks": 1885
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01K9SQJ2R6W75G64X4EN9AMWGY"
+		]
+	},
+	"version": 1
+}
